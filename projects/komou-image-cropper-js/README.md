@@ -1,5 +1,4 @@
 # Image cropper for Angular
-![img.png](img.png)
 
 ## Installation
 
@@ -17,16 +16,20 @@ npm i komou-image-cropper-js --save
               [IMAGE_TYPE]="'image/jpeg'"
               (getCroppedEvent)="getCroppedEvent($event)">
 </komou-image-cropper>
+
+<div style="text-align: center">
+  <img style="height: 200px;" [src]="croppedImageBase64" alt="">
+</div>
 ```
 
 ## In your ts file
 
 ```
-import { KomouImageCropperComponent} from 'komou-image-cropper-js';
+import {KomouImageCropperJsComponent} from 'komou-image-cropper-js';
 
 @Component({
   standalone: true,
-  imports: [KomouImageCropperComponent]
+  imports: [KomouImageCropperJsComponent]
 })
 export class YourComponent {
 
@@ -43,12 +46,12 @@ export class YourComponent {
     
     getCroppedEvent(event: {croppedImageBase64: string, croppedImageFile: File}) {
       this.croppedImageBase64 = event.croppedImageBase64;
-      this.croppedImageFile = croppedImageFile;
+      this.croppedImageFile = event.croppedImageFile;
   }
 }
 ```
 
-### Api
+## Api
 <table class="table">
   <thead>
     <tr>
