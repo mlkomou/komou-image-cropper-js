@@ -1,0 +1,13 @@
+<div class="cropper-container">
+  <div class="canvas-container">
+    <canvas
+      #canvas
+      (mousedown)="onMouseDown($event)"
+      (mousemove)="onMouseMove($event)"
+      (mouseup)="onMouseUp()"
+      (mouseleave)="onMouseUp()"
+      class="crop-canvas"
+      style="display: block;"
+    ></canvas>
+  </div>
+</div>

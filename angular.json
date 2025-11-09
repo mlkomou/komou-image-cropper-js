@@ -97,6 +97,42 @@
           }
         }
       }
+    },
+    "komou-image-cropper-js": {
+      "projectType": "library",
+      "root": "projects/komou-image-cropper-js",
+      "sourceRoot": "projects/komou-image-cropper-js/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:ng-packagr",
+          "options": {
+            "project": "projects/komou-image-cropper-js/ng-package.json"
+          },
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/komou-image-cropper-js/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/komou-image-cropper-js/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular-devkit/build-angular:karma",
+          "options": {
+            "tsConfig": "projects/komou-image-cropper-js/tsconfig.spec.json",
+            "polyfills": [
+              "zone.js",
+              "zone.js/testing"
+            ]
+          }
+        }
+      }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }

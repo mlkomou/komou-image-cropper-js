@@ -1,0 +1,45 @@
+.cropper-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.file-input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.canvas-container {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: auto;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.crop-canvas {
+  display: block;
+  max-width: 100%;
+  cursor: default;
+}
+
+
+.canvas-container {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: auto;
+  max-width: 100%;
+  max-height: 80vh; /* Limiter la hauteur maximum */
+  margin-bottom: 20px;
+}
+
+.crop-canvas {
+  display: block;
+  max-width: 100%;
+  //max-height: 70vh; /* S'assurer que le canvas n'est pas trop grand */
+  cursor: default;
+  user-select: none; /* Empêcher la sélection de texte */
+  -webkit-user-select: none; /* Pour Safari */
+  -moz-user-select: none; /* Pour Firefox */
+}
